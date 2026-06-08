@@ -1,0 +1,12 @@
+{
+  "id": "02-aurora-light",
+  "title": "Aurora Light",
+  "subtitle": "半期総括 ／ ANNUAL LETTER 2026",
+  "description": "01 Aurora Dark のライト姉妹。クリーム白の紙に、ふわりと淡いオーロラ。長尺アニメ・mask grid・background-clip:text は継承、彩度と発光を抑えて上品に。経営報告・周年記念・採用パンフ・四半期総括の読み物に。",
+  "tags": ["light", "aurora", "gradient", "soft", "formal"],
+  "swatches": ["#faf6ee", "#1a1620", "#b09bff", "#8ed1ff", "#ffb4d6"],
+  "slideCount": 12,
+  "patterns": ["cover", "agenda", "section", "statement", "metric", "compare", "flow", "timeline", "grid", "voice", "priorities", "closing"],
+  "fonts": ["Geist", "Noto Sans JP", "Geist Mono"],
+  "createdAt": "2026-05-14"
+}

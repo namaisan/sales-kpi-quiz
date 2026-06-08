@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="売上ダッシュボード勉強会の用語紹介クイズ。Aurora Light テンプレートで作成。" />
+  <title>用語クイズ — 売上ダッシュボード勉強会</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500;700;900&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="deck" id="deck" aria-label="用語クイズ — 売上ダッシュボード勉強会">
+    <div class="deck__track" id="track">
+
+      <!-- ============================================== -->
+      <!-- 01 — Cover                                     -->
+      <!-- ============================================== -->
+      <section class="slide slide--cover" data-layout="cover" data-num="01" aria-roledescription="slide" aria-labelledby="s1-title">
+        <div class="aurora aurora--cover" aria-hidden="true">
+          <div class="aurora__blob aurora__blob--a"></div>
+          <div class="aurora__blob aurora__blob--b"></div>
+          <div class="aurora__blob aurora__blob--c"></div>
+        </div>
+        <div class="grid-overlay" aria-hidden="true"></div>
+        <div class="slide__inner slide__inner--cover">
+          <header class="cover__top reveal" style="--i:0">
+            <div class="brand">
+              <span class="brand__mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M12 2.5 22 20H2L12 2.5Zm0 5.2L6.1 18h11.8L12 7.7Z"/></svg>
+              </span>
+              <span class="brand__name">DOMO&nbsp;勉強会</span>
+            </div>
+            <span class="cover__tag">まずは言葉から</span>
+          </header>
+
+          <div class="cover__main">
+            <h1 id="s1-title" class="display reveal" style="--i:1">
+              用語<br />
+              <span class="display__accent">クイズ</span>
+            </h1>
+            <p class="lede reveal" style="--i:2">
+              このあとのデモに出てくる言葉を、<br />クイズで先に覚えちゃおう！
+            </p>
+          </div>
+
+          <footer class="cover__foot reveal" style="--i:3">
+            <span class="cover__meta-item"><span class="cover__meta-label">Date</span>2026.06.08</span>
+            <span class="dot"></span>
+            <span class="cover__meta-item"><span class="cover__meta-label">Q</span>全7問</span>
+            <span class="dot"></span>
+            <span class="cover__meta-item"><span class="cover__meta-label">Type</span>4択・当てて覚える</span>
+            <span class="dot"></span>
+            <span class="cover__meta-item"><span class="cover__meta-label">By</span>生井</span>
+          </footer>
+        </div>
+      </section>
+
+      <!-- ============================================== -->
+      <!-- 02 — Rules (agenda)                            -->
+      <!-- ============================================== -->
+      <section class="slide" data-layout="agenda" data-num="02" aria-roledescription="slide" aria-labelledby="s2-title">
+        <div class="aurora aurora--subtle" aria-hidden="true">
+          <div class="aurora__blob aurora__blob--a"></div>
+          <div class="aurora__blob aurora__blob--c"></div>
+        </div>
+        <div class="slide__inner">
+          <header class="slide-head reveal" style="--i:0">
+            <span class="kicker">HOW IT WORKS</span>
+            <h2 id="s2-title" class="title">このクイズの進め方</h2>
+          </header>
+
+          <ol class="agenda" role="list">
+            <li class="agenda__item reveal" style="--i:1">
+              <span class="agenda__num">01</span>
+              <span class="agenda__title">全7問。すべて4択です</span>
+              <span class="agenda__time">ALL 7</span>
+            </li>
+            <li class="agenda__item reveal" style="--i:2">
+              <span class="agenda__num">02</span>
+              <span class="agenda__title">知らなくてOK！まず「どれだろう？」と予想</span>
+              <span class="agenda__time">GUESS</span>
+            </li>
+            <li class="agenda__item reveal" style="--i:3">
+              <span class="agenda__num">03</span>
+              <span class="agenda__title">次のスライドをめくると、答え＋かんたん解説</span>
+              <span class="agenda__time">LEARN</span>
+            </li>
+            <li class="agenda__item reveal" style="--i:4">
+              <span class="agenda__num">04</span>
+              <span class="agenda__title">ねらいは「言葉をクイズで覚える」こと</span>
+              <span class="agenda__time">GOAL</span>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ===================== Q1 出題 ===================== -->
+      <section class="slide" data-layout="agenda" data-num="03" aria-roledescription="slide" aria-labelledby="q1-title">
+        <div class="aurora aurora--subtle" aria-hidden="true"><div class="aurora__blob aurora__blob--a"></div></div>
+        <div class="slide__inner">
+          <header class="slide-head reveal" style="--i:0">
+            <span class="kicker">Q1 / 4択</span>
+            <h2 id="q1-title" class="title">「App Studio」はどんなもの？</h2>
+          </header>
+          <ol class="agenda" role="list">
+            <li class="agenda__item reveal" style="--i:1"><span class="agenda__num">①</span><span class="agenda__title">外部データをDomoに取り込むコネクターの設定</span></li>
+            <li class="agenda__item reveal" style="--i:2"><span class="agenda__num">②</span><span class="agenda__title">既存カードを並べるだけの従来型ダッシュボード</span></li>
+            <li class="agenda__item reveal" style="--i:3"><span class="agenda__num">③</span><span class="agenda__title">ダッシュボード／アプリを「自由なレイアウト」で作るビルダー</span></li>
+            <li class="agenda__item reveal" style="--i:4"><span class="agenda__num">④</span><span class="agenda__title">データに自然言語で質問して答えるAI機能</span></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ===================== Q1 答え ===================== -->
+      <section class="slide" data-layout="agenda" data-num="04" aria-roledescription="slide">
+        <div class="aurora aurora--accent" aria-hidden="true"><div class="aurora__blob aurora__blob--a"></div><div class="aurora__blob aurora__blob--c"></div></div>
+        <div class="slide__inner">
+          <header class="slide-head reveal" style="--i:0">
+            <span class="kicker">Q1 ─ 答え合わせ</span>
+            <h2 class="title">正解は <span style="color:var(--accent)">③</span></h2>
+          </header>
+          <ol class="agenda" role="list">
+            <li class="agenda__item reveal" style="--i:1"><span class="agenda__num">①</span><span class="agenda__title" style="color:var(--fg-muted)">外部データをDomoに取り込むコネクターの設定</span></li>
+            <li class="agenda__item reveal" style="--i:2"><span class="agenda__num">②</span><span class="agenda__title" style="color:var(--fg-muted)">既存カードを並べるだけの従来型ダッシュボード</span></li>
+            <li class="agenda__item reveal" style="--i:3;background:var(--accent-tint);border-radius:var(--r-md)"><span class="agenda__num">③</span><span class="agenda__title" style="font-weight:700">ダッシュボード／アプリを「自由なレイアウト」で作るビルダー</span><span class="agenda__time" style="color:var(--accent);font-weight:600">✓ 正解</span></li>
+            <li class="agenda__item reveal" style="--i:4"><span class="agenda__num">④</span><span class="agenda__title" style="color:var(--fg-muted)">データに自然言語で質問して答えるAI機能</span></li>
+          </ol>
+          <p class="reveal" style="--i:5;margin-top:var(--gap-md);font-family:var(--font-jp);color:var(--fg-soft);font-size:var(--t-body-lg);max-width:56ch;">→ 自由なレイアウトでダッシュボード／アプリを作れる Domo のビルダー。従来のDBより設計の自由度が高い。①は接続、④はAI機能で、いずれも別もの。</p>
+        </div>
+      </section>
+
+      <!-- ===================== Q2 出題（アプリ／カスタムアプリ）===================== -->
+      <section class="slide" data-layout="agenda" data-num="05" aria-roledescription="slide" aria-labelledby="q2-title">
+        <div class="aurora aurora--subtle" aria-hidden="true"><div class="aurora__blob aurora__blob--b"></div></div>
+        <div class="slide__inner">
+          <header class="slide-head reveal" style="--i:0">
+            <span class="kicker">Q2 / 4択</span>
+            <h2 id="q2-title" class="title">「Pro-codeアプリ」とは？</h2>
+          </header>
+          <ol class="agenda" role="list">
+            <li class="agenda__item reveal" style="--i:1"><span class="agenda__num">①</span><span class="agenda__title">Analyzer で作る Domo 標準のカード</span></li>
+            <li class="agenda__item reveal" style="--i:2"><span class="agenda__num">②</span><span class="agenda__title">ノーコードで複数ページを組み立てる仕組み</span></li>
+            <li class="agenda__item reveal" style="--i:3"><span class="agenda__num">③</span><span class="agenda__title">データを整形・結合する処理</span></li>
+            <li class="agenda__item reveal" style="--i:4"><span class="agenda__num">④</span><span class="agenda__title">コードで中身を自作した、Domoに載せられるアプリ</span></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ===================== Q2 答え ===================== -->
+      <section class="slide" data-layout="agenda" data-num="06" aria-roledescription="slide">
+        <div class="aurora aurora--accent" aria-hidden="true"><div class="aurora__blob aurora__blob--a"></div><div class="aurora__blob aurora__blob--c"></div></div>
+        <div class="slide__inner">
+          <header class="slide-head reveal" style="--i:0">
+            <span class="kicker">Q2 ─ 答え合わせ</span>
+            <h2 class="title">正解は <span style="color:var(--accent)">④</span></h2>
+          </header>
+          <ol class="agenda" role="list">
+            <li class="agenda__item reveal" style="--i:1"><span class="agenda__num">①</span><span class="agenda__title" style="color:var(--fg-muted)">Analyzer で作る Domo 標準のカード</span></li>
+            <li class="agenda__item reveal" style="--i:2"><span class="agenda__num">②</span><span class="agenda__title" style="color:var(--fg-muted)">ノーコードで複数ページを組み立てる仕組み</span></li>
+            <li class="agenda__item reveal" style="--i:3"><span class="agenda__num">③</span><span class="agenda__title" style="color:var(--fg-muted)">データを整形・結合する処理</span></li>
+            <li class="agenda__item reveal" style="--i:4;background:var(--accent-tint);border-radius:var(--r-md)"><span class="agenda__num">④</span><span class="agenda__title" style="font-weight:700">コードで中身を自作した、Domoに載せられるアプリ</span><span class="agenda__time" style="color:var(--accent);font-weight:600">✓ 正解</span></li>
+          </ol>
+          <p class="reveal" style="--i:5;margin-top:var(--gap-md);font-family:var(--font-jp);color:var(--fg-soft);font-size:var(--t-body-lg);max-width:58ch;">→ コードで自作した、Domoに載せられるアプリ。<strong>Brick・カスタムアプリ・Pro-codeアプリ</strong> は “同じもの” の別名。②はページを作る App Studio で別もの。</p>
+        </div>
+      </section>
+
+      <!-- ===================== Q3 出題（エディタ）===================== -->
+      <section class="slide" data-layout="agenda" data-num="07" aria-roledescription="slide" aria-labelledby="q3-title">
+        <div class="aurora aurora--subtle" aria-hidden="true"><div class="aurora__blob aurora__blob--c"></div></div>
+        <div class="slide__inner">
+          <header class="slide-head reveal" style="--i:0">
+            <span class="kicker">Q3 / 4択</span>
+            <h2 id="q3-title" class="title">「Pro-codeエディタ」とは？</h2>
+          </header>
+          <ol class="agenda" role="list">
+            <li class="agenda__item reveal" style="--i:1"><span class="agenda__num">①</span><span class="agenda__title">グラフの種類や軸を設定する Analyzer の編集画面</span></li>
+            <li class="agenda__item reveal" style="--i:2"><span class="agenda__num">②</span><span class="agenda__title">カスタムアプリの中身の HTML・CSS・JS を書くコード編集画面</span></li>
+            <li class="agenda__item reveal" style="--i:3"><span class="agenda__num">③</span><span class="agenda__title">SQL や式でデータを加工する ビーストモード／SQL 画面</span></li>
+            <li class="agenda__item reveal" style="--i:4"><span class="agenda__num">④</span><span class="agenda__title">ページのレイアウトを組む App Studio の編集画面</span></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ===================== Q3 答え ===================== -->
+      <section class="slide" data-layout="agenda" data-num="08" aria-roledescription="slide">
+        <div class="aurora aurora--accent" aria-hidden="true"><div class="aurora__blob aurora__blob--a"></div><div class="aurora__blob aurora__blob--c"></div></div>
+        <div class="slide__inner">
+          <header class="slide-head reveal" style="--i:0">
+            <span class="kicker">Q3 ─ 答え合わせ</span>
+            <h2 class="title">正解は <span style="color:var(--accent)">②</span></h2>
+          </header>
+          <ol class="agenda" role="list">
+            <li class="agenda__item reveal" style="--i:1"><span class="agenda__num">①</span><span class="agenda__title" style="color:var(--fg-muted)">グラフの種類や軸を設定する Analyzer の編集画面</span></li>
+            <li class="agenda__item reveal" style="--i:2;background:var(--accent-tint);border-radius:var(--r-md)"><span class="agenda__num">②</span><span class="agenda__title" style="font-weight:700">カスタムアプリの中身の HTML・CSS・JS を書くコード編集画面</span><span class="agenda__time" style="color:var(--accent);font-weight:600">✓ 正解</span></li>
+            <li class="agenda__item reveal" style="--i:3"><span class="agenda__num">③</span><span class="agenda__title" style="color:var(--fg-muted)">SQL や式でデータを加工する ビーストモード／SQL 画面</span></li>
+            <li class="agenda__item reveal" style="--i:4"><span class="agenda__num">④</span><span class="agenda__title" style="color:var(--fg-muted)">ページのレイアウトを組む App Studio の編集画面</span></li>
+          </ol>
+          <p class="reveal" style="--i:5;margin-top:var(--gap-md);font-family:var(--font-jp);color:var(--fg-soft);font-size:var(--t-body-lg);max-width:58ch;">→ カスタムアプリ＝Brick の<strong>中身を書く</strong>コード編集画面。①はグラフ作成、④はページ作成で、「書く場所」がそれぞれ違う。</p>
+        </div>
+      </section>
+
+      <!-- ===================== Q4 出題 ===================== -->
+      <section class="slide" data-layout="agenda" data-num="09" aria-roledescription="slide" aria-labelledby="q4-title">
+        <div class="aurora aurora--subtle" aria-hidden="true"><div class="aurora__blob aurora__blob--a"></div></div>
+        <div class="slide__inner">
+          <header class="slide-head reveal" style="--i:0">
+            <span class="kicker">Q4 / 4択</span>
+            <h2 id="q4-title" class="title">「Brick」とは？</h2>
+          </header>
+          <ol class="agenda" role="list">
+            <li class="agenda__item reveal" style="--i:1"><span class="agenda__num">①</span><span class="agenda__title">外部サービスからデータを取り込むコネクター</span></li>
+            <li class="agenda__item reveal" style="--i:2"><span class="agenda__num">②</span><span class="agenda__title">自作HTML／コードで中身を作った、Domoに載せるカード</span></li>
+            <li class="agenda__item reveal" style="--i:3"><span class="agenda__num">③</span><span class="agenda__title">Analyzer で作る標準カードの一種</span></li>
+            <li class="agenda__item reveal" style="--i:4"><span class="agenda__num">④</span><span class="agenda__title">複数のカードをまとめた1ページ分のダッシュボード</span></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ===================== Q4 答え ===================== -->
+      <section class="slide" data-layout="agenda" data-num="10" aria-roledescription="slide">
+        <div class="aurora aurora--accent" aria-hidden="true"><div class="aurora__blob aurora__blob--a"></div><div class="aurora__blob aurora__blob--c"></div></div>
+        <div class="slide__inner">
+          <header class="slide-head reveal" style="--i:0">
+            <span class="kicker">Q4 ─ 答え合わせ</span>
+            <h2 class="title">正解は <span style="color:var(--accent)">②</span></h2>
+          </header>
+          <ol class="agenda" role="list">
+            <li class="agenda__item reveal" style="--i:1"><span class="agenda__num">①</span><span class="agenda__title" style="color:var(--fg-muted)">外部サービスからデータを取り込むコネクター</span></li>
+            <li class="agenda__item reveal" style="--i:2;background:var(--accent-tint);border-radius:var(--r-md)"><span class="agenda__num">②</span><span class="agenda__title" style="font-weight:700">自作HTML／コードで中身を作った、Domoに載せるカード</span><span class="agenda__time" style="color:var(--accent);font-weight:600">✓ 正解</span></li>
+            <li class="agenda__item reveal" style="--i:3"><span class="agenda__num">③</span><span class="agenda__title" style="color:var(--fg-muted)">Analyzer で作る標準カードの一種</span></li>
+            <li class="agenda__item reveal" style="--i:4"><span class="agenda__num">④</span><span class="agenda__title" style="color:var(--fg-muted)">複数のカードをまとめた1ページ分のダッシュボード</span></li>
+          </ol>
+          <p class="reveal" style="--i:5;margin-top:var(--gap-md);font-family:var(--font-jp);color:var(--fg-soft);font-size:var(--t-body-lg);max-width:56ch;">→ Q2・Q3に出てきた “カスタムアプリ＝Pro-codeアプリ” と同じもの。その中身をコードで自作して、Domoの画面に「カード」として載せたものが Brick。①は接続用で別もの。</p>
+        </div>
+      </section>
+
+      <!-- ===================== Q5 出題 ===================== -->
+      <section class="slide" data-layout="agenda" data-num="11" aria-roledescription="slide" aria-labelledby="q5-title">
+        <div class="aurora aurora--subtle" aria-hidden="true"><div class="aurora__blob aurora__blob--b"></div></div>
+        <div class="slide__inner">
+          <header class="slide-head reveal" style="--i:0">
+            <span class="kicker">Q5 / 4択</span>
+            <h2 id="q5-title" class="title">「ryuu」とは？</h2>
+          </header>
+          <ol class="agenda" role="list">
+            <li class="agenda__item reveal" style="--i:1"><span class="agenda__num">①</span><span class="agenda__title">Domoのデータを取得する公式の REST API</span></li>
+            <li class="agenda__item reveal" style="--i:2"><span class="agenda__num">②</span><span class="agenda__title">ブラウザ上でカードを作る Analyzer の別名</span></li>
+            <li class="agenda__item reveal" style="--i:3"><span class="agenda__num">③</span><span class="agenda__title">カスタムアプリを手元で作って公開するコマンドツール</span></li>
+            <li class="agenda__item reveal" style="--i:4"><span class="agenda__num">④</span><span class="agenda__title">アプリに読み込む JavaScript ライブラリ ryuu.js</span></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ===================== Q5 答え ===================== -->
+      <section class="slide" data-layout="agenda" data-num="12" aria-roledescription="slide">
+        <div class="aurora aurora--accent" aria-hidden="true"><div class="aurora__blob aurora__blob--a"></div><div class="aurora__blob aurora__blob--c"></div></div>
+        <div class="slide__inner">
+          <header class="slide-head reveal" style="--i:0">
+            <span class="kicker">Q5 ─ 答え合わせ</span>
+            <h2 class="title">正解は <span style="color:var(--accent)">③</span></h2>
+          </header>
+          <ol class="agenda" role="list">
+            <li class="agenda__item reveal" style="--i:1"><span class="agenda__num">①</span><span class="agenda__title" style="color:var(--fg-muted)">Domoのデータを取得する公式の REST API</span></li>
+            <li class="agenda__item reveal" style="--i:2"><span class="agenda__num">②</span><span class="agenda__title" style="color:var(--fg-muted)">ブラウザ上でカードを作る Analyzer の別名</span></li>
+            <li class="agenda__item reveal" style="--i:3;background:var(--accent-tint);border-radius:var(--r-md)"><span class="agenda__num">③</span><span class="agenda__title" style="font-weight:700">カスタムアプリを手元で作って公開するコマンドツール</span><span class="agenda__time" style="color:var(--accent);font-weight:600">✓ 正解</span></li>
+            <li class="agenda__item reveal" style="--i:4"><span class="agenda__num">④</span><span class="agenda__title" style="color:var(--fg-muted)">アプリに読み込む JavaScript ライブラリ ryuu.js</span></li>
+          </ol>
+          <p class="reveal" style="--i:5;margin-top:var(--gap-md);font-family:var(--font-jp);color:var(--fg-soft);font-size:var(--t-body-lg);max-width:58ch;">→ カスタムアプリを手元で作って Domoに公開するためのコマンドツール。実際に打つコマンドは <strong>domo</strong>。④の ryuu.js は「ryuu が使うライブラリ」で別もの。</p>
+        </div>
+      </section>
+
+      <!-- ===================== Q6 出題（publish）===================== -->
+      <section class="slide" data-layout="agenda" data-num="13" aria-roledescription="slide" aria-labelledby="q6-title">
+        <div class="aurora aurora--subtle" aria-hidden="true"><div class="aurora__blob aurora__blob--c"></div></div>
+        <div class="slide__inner">
+          <header class="slide-head reveal" style="--i:0">
+            <span class="kicker">Q6 / 4択</span>
+            <h2 id="q6-title" class="title">「publish」は何をする操作？</h2>
+          </header>
+          <ol class="agenda" role="list">
+            <li class="agenda__item reveal" style="--i:1"><span class="agenda__num">①</span><span class="agenda__title">データを最新の状態に更新する</span></li>
+            <li class="agenda__item reveal" style="--i:2"><span class="agenda__num">②</span><span class="agenda__title">アプリのコードを手元のPCに保存する</span></li>
+            <li class="agenda__item reveal" style="--i:3"><span class="agenda__num">③</span><span class="agenda__title">作ったアプリをDomoに公開して、本番で使えるようにする</span></li>
+            <li class="agenda__item reveal" style="--i:4"><span class="agenda__num">④</span><span class="agenda__title">アプリを見られる人の権限を設定する</span></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ===================== Q6 答え ===================== -->
+      <section class="slide" data-layout="agenda" data-num="14" aria-roledescription="slide">
+        <div class="aurora aurora--accent" aria-hidden="true"><div class="aurora__blob aurora__blob--a"></div><div class="aurora__blob aurora__blob--c"></div></div>
+        <div class="slide__inner">
+          <header class="slide-head reveal" style="--i:0">
+            <span class="kicker">Q6 ─ 答え合わせ</span>
+            <h2 class="title">正解は <span style="color:var(--accent)">③</span></h2>
+          </header>
+          <ol class="agenda" role="list">
+            <li class="agenda__item reveal" style="--i:1"><span class="agenda__num">①</span><span class="agenda__title" style="color:var(--fg-muted)">データを最新の状態に更新する</span></li>
+            <li class="agenda__item reveal" style="--i:2"><span class="agenda__num">②</span><span class="agenda__title" style="color:var(--fg-muted)">アプリのコードを手元のPCに保存する</span></li>
+            <li class="agenda__item reveal" style="--i:3;background:var(--accent-tint);border-radius:var(--r-md)"><span class="agenda__num">③</span><span class="agenda__title" style="font-weight:700">作ったアプリをDomoに公開して、本番で使えるようにする</span><span class="agenda__time" style="color:var(--accent);font-weight:600">✓ 正解</span></li>
+            <li class="agenda__item reveal" style="--i:4"><span class="agenda__num">④</span><span class="agenda__title" style="color:var(--fg-muted)">アプリを見られる人の権限を設定する</span></li>
+          </ol>
+          <p class="reveal" style="--i:5;margin-top:var(--gap-md);font-family:var(--font-jp);color:var(--fg-soft);font-size:var(--t-body-lg);max-width:58ch;">→ 作ったアプリの設計を Domo に登録・公開する操作。これで本番のダッシュボードに反映される。実際に打つコマンドは <strong>domo publish</strong>。</p>
+        </div>
+      </section>
+
+      <!-- ===================== Q7 出題（filterContainer）===================== -->
+      <section class="slide" data-layout="agenda" data-num="15" aria-roledescription="slide" aria-labelledby="q7-title">
+        <div class="aurora aurora--subtle" aria-hidden="true"><div class="aurora__blob aurora__blob--a"></div></div>
+        <div class="slide__inner">
+          <header class="slide-head reveal" style="--i:0">
+            <span class="kicker">Q7 / 4択</span>
+            <h2 id="q7-title" class="title">「filterContainer」は何のための仕組み？</h2>
+          </header>
+          <ol class="agenda" role="list">
+            <li class="agenda__item reveal" style="--i:1"><span class="agenda__num">①</span><span class="agenda__title">グラフの色やデザインを変える</span></li>
+            <li class="agenda__item reveal" style="--i:2"><span class="agenda__num">②</span><span class="agenda__title">データを古い順に並び替える</span></li>
+            <li class="agenda__item reveal" style="--i:3"><span class="agenda__num">③</span><span class="agenda__title">クリックした項目で、同じ画面の他のカードも一緒に絞り込む</span></li>
+            <li class="agenda__item reveal" style="--i:4"><span class="agenda__num">④</span><span class="agenda__title">表示するデータの件数を制限する</span></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ===================== Q7 答え ===================== -->
+      <section class="slide" data-layout="agenda" data-num="16" aria-roledescription="slide">
+        <div class="aurora aurora--accent" aria-hidden="true"><div class="aurora__blob aurora__blob--a"></div><div class="aurora__blob aurora__blob--c"></div></div>
+        <div class="slide__inner">
+          <header class="slide-head reveal" style="--i:0">
+            <span class="kicker">Q7 ─ 答え合わせ</span>
+            <h2 class="title">正解は <span style="color:var(--accent)">③</span></h2>
+          </header>
+          <ol class="agenda" role="list">
+            <li class="agenda__item reveal" style="--i:1"><span class="agenda__num">①</span><span class="agenda__title" style="color:var(--fg-muted)">グラフの色やデザインを変える</span></li>
+            <li class="agenda__item reveal" style="--i:2"><span class="agenda__num">②</span><span class="agenda__title" style="color:var(--fg-muted)">データを古い順に並び替える</span></li>
+            <li class="agenda__item reveal" style="--i:3;background:var(--accent-tint);border-radius:var(--r-md)"><span class="agenda__num">③</span><span class="agenda__title" style="font-weight:700">クリックした項目で、同じ画面の他のカードも一緒に絞り込む</span><span class="agenda__time" style="color:var(--accent);font-weight:600">✓ 正解</span></li>
+            <li class="agenda__item reveal" style="--i:4"><span class="agenda__num">④</span><span class="agenda__title" style="color:var(--fg-muted)">表示するデータの件数を制限する</span></li>
+          </ol>
+          <p class="reveal" style="--i:5;margin-top:var(--gap-md);font-family:var(--font-jp);color:var(--fg-soft);font-size:var(--t-body-lg);max-width:58ch;">→ 画面の要素をクリックすると、同じ画面の他のカードも連動して絞り込まれる仕組み。今日のダッシュボードの“クリック連動フィルタ”がこれ。</p>
+        </div>
+      </section>
+
+      <!-- ============================================== -->
+      <!-- 17 — Closing                                   -->
+      <!-- ============================================== -->
+      <section class="slide slide--closing" data-layout="closing" data-num="17" aria-roledescription="slide" aria-labelledby="s17-title">
+        <div class="aurora aurora--cover aurora--warm" aria-hidden="true">
+          <div class="aurora__blob aurora__blob--a"></div>
+          <div class="aurora__blob aurora__blob--b"></div>
+          <div class="aurora__blob aurora__blob--c"></div>
+        </div>
+        <div class="grid-overlay grid-overlay--dots" aria-hidden="true"></div>
+        <div class="slide__inner slide__inner--center">
+          <span class="kicker reveal" style="--i:0">NEXT</span>
+          <h2 id="s17-title" class="closing__title reveal" style="--i:1">では、実際に見てみよう！</h2>
+          <p class="closing__text reveal" style="--i:2">
+            いま出てきた言葉は、<br />
+            このあとのデモに全部登場します。<br />
+            「あ、これか！」を楽しみに。
+          </p>
+          <div class="closing__signature reveal" style="--i:3">
+            <span class="closing__signature-name">生井</span>
+            <span class="closing__signature-role">売上ダッシュボード勉強会</span>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- ===== Chrome: navigation, counter, progress ===== -->
+    <div class="chrome" aria-hidden="false">
+      <div class="chrome__brand">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="14" height="14"><path fill="currentColor" d="M12 2.5 22 20H2L12 2.5Zm0 5.2L6.1 18h11.8L12 7.7Z"/></svg>
+        </span>
+        <span>用語クイズ / 売上ダッシュボード勉強会</span>
+      </div>
+
+      <nav class="controls" aria-label="Slide navigation">
+        <button class="control" data-action="prev" aria-label="Previous slide">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg>
+        </button>
+        <div class="counter" aria-live="polite">
+          <span id="cur">01</span><span class="counter__sep">/</span><span id="tot">17</span>
+        </div>
+        <button class="control" data-action="next" aria-label="Next slide">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
+        </button>
+      </nav>
+    </div>
+
+    <div class="progress" aria-hidden="true">
+      <div class="progress__bar" id="bar"></div>
+    </div>
+
+    <div class="hint" id="hint" aria-hidden="true">
+      <kbd>←</kbd><kbd>→</kbd> でページ送り
+    </div>
+
+  </main>
+
+  <script src="app.js"></script>
+  <script>
+    /* Hint chip: fade out after 4.5s, or as soon as the user presses any key. */
+    (() => {
+      const hint = document.getElementById('hint');
+      if (!hint) return;
+      const hide = () => hint.setAttribute('data-hidden', 'true');
+      setTimeout(hide, 4500);
+      document.addEventListener('keydown', hide, { once: true });
+      document.addEventListener('click', hide, { once: true });
+    })();
+  </script>
+</body>
+</html>
